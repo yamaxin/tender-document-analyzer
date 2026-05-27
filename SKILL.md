@@ -12,7 +12,7 @@ inputs:
 outputs:
   - 《招标文件分析报告》（.docx，保存至桌面）
   - 《废标条款核查对照表》（.docx，保存至桌面）
-output_note: "输出文件保存路径：/Users/yamaxin/Desktop/，文件名格式：{招标编号}_招标文件分析报告.docx 和 {招标编号}_废标条款核查对照表.docx"
+output_note: "输出文件保存路径：~/Desktop/，文件名格式：{招标编号}_招标文件分析报告.docx 和 {招标编号}_废标条款核查对照表.docx"
 tags:
   - tender
   - bidding
